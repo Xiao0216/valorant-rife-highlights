@@ -1,4 +1,4 @@
 interface:
-  display_name: "无畏契约 RIFE 高光剪辑"
-  short_description: "用 RIFE 补帧、局部慢动作和轻锐化制作 120 帧游戏高光"
-  default_prompt: "用 $valorant-rife-highlights 把我的录屏剪成 120 帧高光，保留原声和原始比例。"
+  display_name: "120 帧高清丝滑版"
+  short_description: "传入一个视频，生成保留全片、原速和原声的 120 帧高清 MP4"
+  default_prompt: "用 $valorant-rife-highlights 把这个视频转成 120 帧高清丝滑版。"
